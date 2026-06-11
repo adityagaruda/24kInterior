@@ -1,0 +1,67 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🔥 BASE THEME -->
+    <style name="Base.Theme._24kInteriorApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- 🎨 BRAND COLORS -->
+        <item name="colorPrimary">#C8A951</item>        <!-- Gold -->
+        <item name="colorOnPrimary">#000000</item>      <!-- Text on gold -->
+
+        <item name="colorSecondary">#0F0F0F</item>      <!-- Black -->
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:colorBackground">#FFFFFF</item>
+
+        <!-- 🔥 REMOVE DEFAULT BLUE EFFECT -->
+        <item name="colorPrimaryContainer">#C8A951</item>
+        <item name="colorSecondaryContainer">#0F0F0F</item>
+
+        <!-- 🔥 BUTTON FIX -->
+        <item name="materialButtonStyle">@style/CustomButtonStyle</item>
+
+    </style>
+
+    <!-- 🔥 APP THEME -->
+    <style name="Theme._24kInteriorApp" parent="Base.Theme._24kInteriorApp" />
+
+
+
+    <!-- 🔥 CUSTOM BUTTON STYLE -->
+    <style name="CustomButtonStyle" parent="Widget.Material3.Button">
+        <item name="backgroundTint">#C8A951</item>
+        <item name="android:textColor">#000000</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="BottomItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="BottomItemCenter">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/bg_add_button</item>
+    </style>
+
+    <style name="TabBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/bg_tab</item>
+    </style>
+    <style name="TabItem">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/bg_tab_item_unselected</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:padding">6dp</item>
+    </style>
+</resources>
