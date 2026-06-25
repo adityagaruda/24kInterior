@@ -16,9 +16,7 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-
         loadFragment(HomeFragment())
-
         findViewById<View>(R.id.navHome).setOnClickListener {
             loadFragment(HomeFragment())
         }
